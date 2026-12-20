@@ -69,6 +69,19 @@ odd length 23, which alone rules out bipartiteness.
   The problems appeared in *Discrete Mathematics* 197–198 (1999), pp. 799–812.
 - [Conference archive](https://webspace.maths.qmul.ac.uk/p.j.cameron/bcc16.html).
 
+### 2026 update — Barnette’s conjecture
+
+**The answer to BCC16.1 is yes.** Barnette’s conjecture asserts that every
+finite simple cubic, bipartite, 3-connected planar graph has a Hamiltonian
+cycle. Every graph in BCC16.1 satisfies these hypotheses. The extra condition
+that its edges split into two trees and a cycle is unnecessary.
+
+OpenAI presented a proof in the 24 September 2026 preprint
+[*Paired states and Hamiltonian cycles in cubic bipartite planar graphs*](https://github.com/openai/math/tree/main/preprints/Paired-states-and-Hamiltonian-cycles-in-cubic-bipartite-planar-graphs-September-24-2026).
+On 21 October 2026, Zhentao Li posted
+[*A note on the proof of Barnette’s conjecture*](https://arxiv.org/abs/2610.30490),
+an exposition that replaces an exponential sum with a combinatorial argument.
+
 ## Rebuild the PDFs
 
 Run the following from this directory with Python 3.8+ and Ghostscript
